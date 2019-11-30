@@ -148,7 +148,7 @@ Per aggiungere altri sottodomini bisogna:
 3. Riavviare Apache
 4. Estendere il certificato SSL utilizzando sempre il comando `certbot` e seguendo le istruzioni. (Su questo ultimo punto non so perché ma io ho spesso problemi e alla fine mi ritrovo sempre a dover reinstallare tutto da zero ogni volta che devo aggiungere un nuovo sito)
 
-**Configurazioni per diversi servizi**
+**CONFIGURAZIONI SITI**
 
 **Home Assistant**
 
