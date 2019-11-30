@@ -3,5 +3,5 @@ Nulla è farina del mio sacco, ringrazio per questo la bella comunità che ruota
 
 Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematiche per punti:
 
-* Installare Proxmox
+* [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/Installare-Proxmox)
 
