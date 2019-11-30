@@ -1,0 +1,1 @@
+Questa parte è veramente semplice, ho seguito la prima parte della fantastica guida scritta da Daxda su [Saggiamente](https://www.saggiamente.com/2019/03/configurare-un-nuc-con-proxmox-ed-hassio-trasferendo-anche-la-configurazione-da-un-raspberry/)
