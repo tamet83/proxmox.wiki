@@ -1,7 +1,14 @@
 Questa non vuole essere una vera e propria guida, bensì un libro degli appunti dove indicare porzioni di codice utilizzate per realizzare la mia configurazione di Proxmox.
 Nulla è farina del mio sacco, ringrazio per questo la bella comunità che ruota intorno a [Saggiamente](https://www.saggiamente.com/) ed in particolare [Daxda](https://github.com/daxda) che mi ha supportato in moltissimi dei passaggi che cercherò di riportare in queste pagine.
 
+L'hardware che utilizzo è il seguente:
+* [Intel Nuc Kit nuc8i3beh](https://amzn.to/2P3986J)
+* [Crucial Memoria da 16 GB](https://amzn.to/34yYVW8)
+* [Crucial MX500](https://amzn.to/33CmVGk)
+* HD meccanico da 500 GB avanzato da un vecchio PC (Opzionale)
+
 Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematiche per punti:
 
 * [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/Installare-Proxmox)
+* 
 
