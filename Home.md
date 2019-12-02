@@ -10,5 +10,4 @@ L'hardware che utilizzo è il seguente:
 Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematiche per punti:
 
 * [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/Installare-Proxmox)
-* [https://github.com/tamet83/proxmox/wiki/2_Apache](Apache)
-
+* [Apache](https://github.com/tamet83/proxmox/wiki/2_Apache)
