@@ -183,9 +183,10 @@ Ricordarsi di cambiare sempre i valori `nome_scelto.dominio.it` e `192.168.x.x:8
 
 Se invece si volesse aumentare la sicurezza e impedire l'accesso alle pagine degli addon è sufficiente aggiungere questa riga di codice nella configurazione sotto la riga contenente il `ServerName`
 
-`Header always set Strict-Transport-Security "max-age=31536000; includeSubdomains; preload"
- Header always set X-Frame-Options DENY
-`
+````
+Header always set Strict-Transport-Security "max-age=31536000; includeSubdomains; preload"
+Header always set X-Frame-Options DENY
+````
 
 **Bitwarden**
 
