@@ -169,7 +169,7 @@ Con questa configurazione è possibile accedere da remoto alla propria istanza d
   ProxyPreserveHost On
   ProxyRequests off
   ProxyPass /api/websocket ws://192.168.x.x:8123/api/websocket
-  ProxyPassReverse /api/websocket ws://192.168.x.x:8123/api/w$
+  ProxyPassReverse /api/websocket ws://192.168.x.x:8123/api/websocket
   ProxyPass / http://192.168.x.x:8123/
   ProxyPassReverse / http://192.168.x.x:8123/
   RewriteEngine on
@@ -183,8 +183,8 @@ Ricordarsi di cambiare sempre i valori `nome_scelto.dominio.it` e `192.168.x.x:8
 
 Se invece si volesse aumentare la sicurezza e impedire l'accesso alle pagine degli addon è sufficiente aggiungere questa riga di codice nella configurazione sotto la riga contenente il `ServerName`
 
-`Header always set Strict-Transport-Security "max-age=31536000; includeSubdomains; pre$
-  Header always set X-Frame-Options DENY
+`Header always set Strict-Transport-Security "max-age=31536000; includeSubdomains; preload"
+ Header always set X-Frame-Options DENY
 `
 
 **Bitwarden**
