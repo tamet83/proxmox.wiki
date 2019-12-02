@@ -197,7 +197,7 @@ Header always set X-Frame-Options DENY
 </VirtualHost>
 <VirtualHost *:443>
        ServerName nome_scelto.dominio.it
-       Header always set Strict-Transport-Security "max-age=31$
+       Header always set Strict-Transport-Security "max-age=31536000; includeSubdomains; preload"
        Header always set X-Frame-Options DENY
        ProxyPreserveHost On
        ProxyRequests off
