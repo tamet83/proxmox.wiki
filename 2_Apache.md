@@ -11,6 +11,8 @@ I passi da seguire sono:
 
 Non descriverò questa parte perché sul web è davvero pieno di guide. Inoltre, la procedura guidata di proxmox è molto semplice. L'unico consiglio è di impostare un indirizzo IP statico per evitare di assegnarlo dal modem/router (personalmente non amo assegnare gli IP da modem/router quando posso evitare).
 
+Io ad esempio ho usato un container, non privilegiato, basato su Ubuntu 16
+
 **Installare i pacchetti necessari**
 
 Per accedere tramite consolle, i dati sono:
@@ -42,6 +44,8 @@ Siccome nella stra grande maggioranza dei casi tutte le connessioni fornite dai 
 Esistono numerosi servizi che permettono di ovviare a queste problematiche, quello che utilizziamo noi nella community di saggiamente è [Duck DNS](https://www.duckdns.org/). Il funzionamento è molto semplice e per capire come impostarlo vi consiglio di leggere come [configurare DuckDNS](https://www.saggiamente.com/2018/06/guida-accedere-dallesterno-ad-home-assistant-via-https-con-un-certificato-ssl-valido/).
 
 Una volta create il servizio DDNS si può poi impostare il record sulle impostazioni del nostro dominio. Non avendo un IP statico il tipo di record si chiama CNAME e deve puntare al sito nome_scelto.duckdns.org.
+
+**NB** è importante creare uno script cron per inviare l'IP che il nostro provider ci assegna al servizio DuckDns. Basta seguire la guida [Linux Cron](https://www.duckdns.org/install.jsp).
 
 Un altro dettaglio da inserire nel record è il nome del sottodimio che utilizzeremo per il file di configurazione di Apache. Un esempio potrebbe essere "proxmox" (senza virgolette) se volessimo accedere dall'esterno alle impostazioni di Proxmox digitando proxmox.miodominio.it
 
