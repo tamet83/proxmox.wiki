@@ -208,3 +208,4 @@ chmod 755 /var/lib/lxc/xxx/mount_hook.sh
 
 A questo punto, per verificare che sia tutto funzionante basta avviare la riproduzione di un video da un dispositivo forzando la codifica. Nella bacheca di Plex dovremmo vedere le seguenti informazioni:
 
+![](https://github.com/tamet83/proxmox/blob/master/Immagini/Transcodifica.JPG)
