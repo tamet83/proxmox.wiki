@@ -49,7 +49,7 @@ Una volta create il servizio DDNS si può poi impostare il record sulle impostaz
 
 Un altro dettaglio da inserire nel record è il nome del sottodimio che utilizzeremo per il file di configurazione di Apache. Un esempio potrebbe essere "proxmox" (senza virgolette) se volessimo accedere dall'esterno alle impostazioni di Proxmox digitando proxmox.miodominio.it
 
-![](https://github.com/tamet83/proxmox/blob/master/CNAME.PNG)
+![](https://github.com/tamet83/proxmox/blob/master/Immagini/CNAME.png)
 
 **Creare file .conf per i sottodomini**
 Ipotizziamo di aver creato un record nel nostro dominio per proxmox, vediamo cosa bisogna fare per attivare il reverse proxy nel container che abbiamo creato.
