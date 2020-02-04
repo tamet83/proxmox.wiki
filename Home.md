@@ -11,3 +11,4 @@ Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematich
 
 * [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/Installare-Proxmox)
 * [Apache](https://github.com/tamet83/proxmox/wiki/2_Apache)
+* [Plex - LXC - NAS](https://github.com/tamet83/proxmox/wiki/3_Plex-su-LXC-con-accesso-al-NAS)
