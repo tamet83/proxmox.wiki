@@ -104,7 +104,7 @@ A questo punto possiamo lanciare il comando `apt-get update` e dovremmo vedere n
 
 **Abilitare il Passthrough della GPU**
 
-La prima parte di questo passaggio va eseguito nella Shell del nodo PVE di Proxmox.
+La prima parte di questo passaggio va eseguito nella **Shell del nodo PVE** di Proxmox.
 Lanciare i seguenti comandi:
 
 ````
