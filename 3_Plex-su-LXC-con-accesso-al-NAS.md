@@ -11,6 +11,8 @@ Gli obiettivi di questa guida sono:
 2. Poter installare gli aggiornamenti mediante il comando "apt-get upgrade";
 3. Abilitare passthrough della GPU a cui sarà demandata la transcodifica dei contenuti multimediali non supportati.
 
+I primi due punti vanno eseguiti nella shell del container, mentre l’ultimo dalla shell del nodo PVE
+
 **Creare un container LXC**
 
 Non descriverò questa parte perché sul web è davvero pieno di guide. Inoltre, la procedura guidata di proxmox è molto semplice. L'unico consiglio è di impostare un indirizzo IP statico per evitare di assegnarlo dal modem/router (personalmente non amo assegnare gli IP da modem/router quando posso evitare).
