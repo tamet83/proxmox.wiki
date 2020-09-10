@@ -6,7 +6,7 @@ I passaggi da svolgere sono i seguenti:
 2. Installazione di Docker e Docker compose;
 3. Installazione dell'immagine di [Bitwarden RS](https://github.com/dani-garcia/bitwarden_rs) (una versione alleggerita di bitwarden originale)
 
-**Creazione di un container LXC**
+## **Creazione di un container LXC**
 
 Il container che andremo a creare deve essere **privilegiato** e dobbiamo assicurarci che non venga lanciato una volta terminata l'operazione.
 
@@ -40,7 +40,7 @@ lxc.cap.drop:
 
 Per sicurezza riavviare Proxmox una volta salvate le modifiche.
 
-**Docker e Docker Compose**
+## **Docker**
 
 Per l'installazione di Docker bisogna spostarsi nella Console del container appena creato e si può seguire la [guida ufficiale](https://docs.docker.com/install/linux/docker-ce/ubuntu/) per una distribuzione UBUNTU, che verrà riportata di seguito. Sul sito si trovano le guide per altre [distribuzioni LINUX](https://docs.docker.com/engine/install/).
 
@@ -94,7 +94,7 @@ docker run hello-world
 
 A questo punto è possibile scegliere se installare Docker compose e poi installare bitwarden oppure installare direttamente docker compose.
 
-**Docker Compose**
+## **Docker Compose**
 
 Si può sempre far riferimento alla [guida ufficiale](https://docs.docker.com/compose/install/), riportata di seguito per sistemi Linux.
 ```
@@ -106,7 +106,7 @@ Per verificare l'installazione digitare:
 docker-compose --version
 ```
 
-**Bitwarden RS**
+## **Bitwarden RS**
 Basta digitare:
 ```
 docker pull bitwardenrs/server:latest
