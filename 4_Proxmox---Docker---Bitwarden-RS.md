@@ -109,11 +109,47 @@ docker-compose --version
 **Bitwarden RS**
 Basta digitare:
 ```
+docker pull bitwardenrs/server:latest
+```
+**NB** Prima di avviare il container creeremo un file di configurazione per far si che Docker avvii in automatico bitwarden e per abilitare l'accesso amministratore.
 
+Creiamo un file di configurazione digitando:
 
+```
+nano /docker-compose.yaml
+```
+e copiamo queste righe al suo interno:
 
+```
+version: "3"
 
+services:
+  bitwarden:
+    image: bitwardenrs/server
+    restart: always # Fa ripartire il container ogni volta, ad es. crash o all'avvio del demone di sistema docker.
+    volumes:
+      - ./bw-data:/data
+    ports:
+      - "80:80"
+      - "3012:3012"
+    environment:
+      WEBSOCKET_ENABLED: "true" # Required to use websockets
+      SIGNUPS_ALLOWED: "true" # set to false to disable signups
+	ADMIN_TOKEN=CWA1tDUvDo4SFAExjxxHcYebtkZBSXFPdnC7ICUt1YagqQGQ/n7TThx7mtloH1LE #Codice arbitrario
+```
 
+**NB** Per generare un codice casuale è sufficiente lanciare questo comando:
+```
+openssl rand -base64 48
+```
+Una volta salvato il file yaml digitare il seguente comando per avviare il container con docker compose:
+```
+docker-compose up -d bitwarden 
+```
 
-
-
+Per aggiornare in futuro Bitwarden digitare i seguenti comandi:
+```
+docker-compose down bitwarden
+docker-compose pull bitwarden
+docker-compose up -d bitwarden
+```
