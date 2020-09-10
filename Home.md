@@ -9,7 +9,7 @@ L'hardware che utilizzo è il seguente:
 
 Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematiche per punti:
 
-* [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/Installare-Proxmox)
-* [Apache](https://github.com/tamet83/proxmox/wiki/2_Apache)
-* [Plex - LXC - NAS](https://github.com/tamet83/proxmox/wiki/3_Plex-su-LXC-con-accesso-al-NAS)
-* [Proxmox - Docker - Bitwarden RS](https://github.com/tamet83/proxmox/wiki/4_Proxmox,-Docker,-Bitwarden-RS)
+* [Installare Proxmox](https://github.com/tamet83/proxmox/wiki/1.-Installare-Proxmox)
+* [Apache](https://github.com/tamet83/proxmox/wiki/2.-Apache)
+* [Plex - LXC - NAS](https://github.com/tamet83/proxmox/wiki/3.-Plex-su-LXC-con-accesso-al-NAS)
+* [Proxmox - Docker - Bitwarden RS](https://github.com/tamet83/proxmox/wiki/4.-Proxmox,-Docker,-Bitwarden-RS)
