@@ -13,3 +13,4 @@ Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematich
 * [Apache](https://github.com/tamet83/proxmox/wiki/2.-Apache)
 * [Plex - LXC - NAS](https://github.com/tamet83/proxmox/wiki/3.-Plex-su-LXC-con-accesso-al-NAS)
 * [Proxmox - Docker - Bitwarden RS](https://github.com/tamet83/proxmox/wiki/4.-Proxmox,-Docker,-Bitwarden-RS)
+* [Gestire lo spegnimento del NAS da Home Assistant](https://github.com/tamet83/proxmox/wiki/5.-Gestire-lo-spegnimento-del-NAS-da-Home-Assistant)
