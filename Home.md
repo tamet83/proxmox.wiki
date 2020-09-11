@@ -13,4 +13,4 @@ Per cercare di fare un po' di ordine, ho pensato di trattare le diverse tematich
 * [Apache - Reverse Proxy - LXC](https://github.com/tamet83/proxmox/wiki/2.-Apache)
 * [Plex - LXC - NAS](https://github.com/tamet83/proxmox/wiki/3.-Plex-su-LXC-con-accesso-al-NAS)
 * [Proxmox - Docker - Bitwarden RS](https://github.com/tamet83/proxmox/wiki/4.-Proxmox,-Docker,-Bitwarden-RS)
-* [Gestire lo spegnimento del NAS da Home Assistant](https://github.com/tamet83/proxmox/wiki/5.-Automatizzare-l%E2%80%99accensione-e-lo-spegnimento-di-un-NAS-sulla-base-dello-stato-di-un-UPS)
+* [Automatizzare accensione e spegnimento del NAS in base allo stato di un UPS](https://github.com/tamet83/proxmox/wiki/5.-Automatizzare-l%E2%80%99accensione-e-lo-spegnimento-di-un-NAS-sulla-base-dello-stato-di-un-UPS)
